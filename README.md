@@ -2,7 +2,7 @@
 
 **The city is dreaming. You are the only one awake.**
 
-### ▶ [Play VESPERMOURN in your browser](https://dev-gu.github.io/DarkLike/)
+### ▶ [Play VESPERMOURN in your browser](https://dev-gu.github.io/VESPERMOURN/)
 
 No install, no account, no download. A desktop browser and a keyboard are all you need —
 progress is stored in your browser. Gamepads work too; the game is not built for touch screens.
@@ -61,14 +61,14 @@ The game is plain HTML, CSS and JavaScript with no build step and no dependencie
 `index.html` and it runs. To serve it the way GitHub Pages does:
 
 ```sh
-git clone https://github.com/Dev-gu/DarkLike.git
-cd DarkLike
+git clone https://github.com/Dev-gu/VESPERMOURN.git
+cd VESPERMOURN
 python -m http.server 8080
 # open http://localhost:8080
 ```
 
 The published build is the same three things the workflow uploads: `index.html`, `js/` and `lib/`.
-Every push to `main` republishes <https://dev-gu.github.io/DarkLike/> through
+Every push to `main` republishes <https://dev-gu.github.io/VESPERMOURN/> through
 `.github/workflows/pages.yml`; nothing else in this repository is shipped to players.
 
 ## Under the hood
@@ -113,4 +113,4 @@ itself needs neither.
 
 ---
 
-**[Play the latest build →](https://dev-gu.github.io/DarkLike/)**
+**[Play the latest build →](https://dev-gu.github.io/VESPERMOURN/)**
