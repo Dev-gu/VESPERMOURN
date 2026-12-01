@@ -1,0 +1,20 @@
+{
+  "_help": "Game Forge config (read by every devtools command). Field guide: devtools/docs/tools.md#config. genre must be one of the gate genres in devtools/docs/genres.md; tier is the quality tier you are working toward (1-5).",
+  "entry": "index.html",
+  "genre": "other",
+  "tier": 5,
+  "viewport": "1280x720",
+  "viewports": ["1280x720", "1920x1080", "800x600"],
+  "startSteps": "click center; wait 300; cmd start; wait 800",
+  "restartSteps": "cmd start; wait 800",
+  "playScreen": "play",
+  "requiredScreens": ["title", "play", "pause", "settings", "gameover"],
+  "screenAliases": {},
+  "screenSteps": {},
+  "content": {},
+  "floorOverrides": {},
+  "feel": { "mode": "topdown", "keys": { "right": "ArrowRight", "left": "ArrowLeft", "up": "ArrowUp", "down": "ArrowDown", "jump": "Space" }, "targets": {} },
+  "sim": { "runs": 40, "opts": {}, "checks": [] },
+  "playtestSeconds": 30,
+  "waivers": {}
+}

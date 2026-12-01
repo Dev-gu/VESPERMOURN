@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VESPERMOURN — a gothic arena roguelite</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #050304; overflow: hidden; }
+  canvas { display: block; touch-action: none; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<!-- load order matters: libraries, engine, init, data, systems, scenes, boot -->
+<script src="lib/art.js"></script>
+<script src="lib/sfx.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/devhook.js"></script>
+<script>Engine.init({ width: 1920, height: 1080, letterbox: '#050304' });</script>
+<script src="js/data/core.js"></script>
+<script src="js/data/weapons.js"></script>
+<script src="js/data/items.js"></script>
+<script src="js/data/enemies.js"></script>
+<script src="js/data/bosses.js"></script>
+<script src="js/data/characters.js"></script>
+<script src="js/data/maps.js"></script>
+<script src="js/systems/stats.js"></script>
+<script src="js/systems/ui.js"></script>
+<script src="js/systems/world.js"></script>
+<script src="js/systems/sprites.js"></script>
+<script src="js/systems/bullets.js"></script>
+<script src="js/systems/enemies.js"></script>
+<script src="js/systems/run.js"></script>
+<script src="js/scenes/title.js"></script>
+<script src="js/scenes/select.js"></script>
+<script src="js/scenes/play.js"></script>
+<script src="js/scenes/levelup.js"></script>
+<script src="js/scenes/shop.js"></script>
+<script src="js/scenes/menus.js"></script>
+<script src="js/scenes/meta.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

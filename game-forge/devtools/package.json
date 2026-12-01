@@ -1,0 +1,7 @@
+{
+  "name": "game-forge-devtools",
+  "private": true,
+  "description": "Dev-only tools for testing the game (text vision, labs, gate). The game itself has zero dependencies.",
+  "scripts": { "forge": "node forge.js" },
+  "dependencies": { "playwright": "^1.50.0" }
+}

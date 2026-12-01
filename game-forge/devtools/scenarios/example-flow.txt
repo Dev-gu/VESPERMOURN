@@ -1,0 +1,26 @@
+# Example scenario (written for the starter demo; copy and adapt ids/screens for your game).
+# Run: node devtools/forge.js look --scenario devtools/scenarios/example-flow.txt
+click center
+wait 400
+expect __game.state().screen === 'title'
+shot title
+click @play
+wait 900
+expect __game.state().screen === 'play'
+hold d+s 600
+shot playing
+key Escape
+wait 400
+expect __game.state().paused
+click @settings
+wait 400
+shot settings
+key Escape
+wait 300
+key Escape
+wait 400
+expect __game.state().screen === 'play'
+cmd lose
+wait 1200
+expect __game.state().screen === 'gameover'
+shot gameover

@@ -1,0 +1,39 @@
+{
+  "_help": "VESPERMOURN — gothic arena roguelite (Game Forge project).",
+  "entry": "index.html",
+  "genre": "arena-roguelite",
+  "tier": 5,
+  "viewport": "1280x720",
+  "viewports": ["1280x720", "1920x1080", "800x600"],
+  "startSteps": "cmd start; wait 1200",
+  "restartSteps": "cmd start; wait 1200",
+  "playScreen": "play",
+  "requiredScreens": ["title", "play", "pause", "settings", "gameover"],
+  "screenAliases": {},
+  "screenSteps": {
+    "title": "wait 500",
+    "charsel": "cmd goto charsel; wait 500",
+    "chapters": "cmd goto chapters; wait 500",
+    "play": "cmd start; wait 1200",
+    "shop": "cmd start; wait 600; cmd shop; wait 200; cmd goto shop; wait 500",
+    "levelup": "cmd start; wait 600; cmd xp 60; wait 200; cmd goto levelup; wait 500",
+    "pause": "cmd start; wait 600; cmd goto pause; wait 500",
+    "settings": "cmd goto settings; wait 500",
+    "codex": "cmd goto codex; wait 500",
+    "achievements": "cmd goto achievements; wait 500",
+    "reliquary": "cmd goto reliquary; wait 500",
+    "gameover": "cmd start; wait 600; cmd lose; wait 1600",
+    "victory": "cmd start; wait 600; cmd win; wait 1600",
+    "credits": "cmd goto credits; wait 500"
+  },
+  "content": {},
+  "floorOverrides": {},
+  "feel": { "mode": "topdown", "keys": { "right": "ArrowRight", "left": "ArrowLeft", "up": "ArrowUp", "down": "ArrowDown", "jump": "Space" }, "targets": {}, "setup": "cmd start; wait 900; cmd god true; cmd teleport 1600 1100; wait 400" },
+  "sim": { "runs": 10, "seed": 1, "opts": { "maxTime": 900, "policy": "greedy" }, "checks": [
+    { "metric": "survivedSec", "stat": "min", "min": 60, "why": "even the dumb bot must not die in under a minute" },
+    { "metric": "wave", "stat": "median", "min": 12, "why": "greedy bot should at least clear chapter 2" },
+    { "metric": "level", "stat": "median", "min": 8, "why": "levelling should keep pace with the waves" }
+  ] },
+  "playtestSeconds": 45,
+  "waivers": {}
+}
