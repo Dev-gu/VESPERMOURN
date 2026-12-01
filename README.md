@@ -38,8 +38,9 @@ of a weapon merge into the next tier (I → IV) when you pick them up between wa
   of that wave with your health, gold, weapons and relics intact (and the same shop offers, if you
   left in the shop).
 - **Save & Quit** in the pause menu keeps the snapshot. **Abandon Run** deletes it.
-- **Dying or winning deletes it.** A dead run cannot be reloaded — that is the point. You keep
-  your cinders and start the next descent from the top.
+- **Dying or winning deletes it.** A dead run cannot be reloaded — that is the point. Your
+  cinders and unlocks are kept, and every layer you have already reached stays open on the
+  layer-select screen.
 - The snapshot lives in `localStorage`. Clearing this site's browser data resets everything.
 
 ## What is down there
