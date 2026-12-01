@@ -1,3 +1,15 @@
+# Generated test output and local tooling
 devtools/out/
 devtools/node_modules/
 node_modules/
+devtools/tmp-*
+*.log
+
+# Vendored agent skill copy (the live toolchain is devtools/)
+game-forge/
+
+# Editor and host local state
+.freebuff/
+.cloud-attachments/
+.DS_Store
+Thumbs.db

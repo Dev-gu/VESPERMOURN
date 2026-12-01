@@ -29,7 +29,7 @@ window.DATA = window.DATA || {};
     e('cowl', 'Cowl', 1, 'chase', {
       hp: 26, speed: 118, dmg: 9, r: 29, xp: 2, gold: 1,
       look: { body: 'tall', r: 29, color: 'enemy', eyes: 2, eyeStyle: 'sleepy', mouth: 'frown', ears: 'round', seed: 5 },
-      desc: 'A hooded mourner. Slower, but it can take a hit.',
+      desc: 'A hooded sleeper. Slower, but it can take a hit.',
     }),
     e('ratling', 'Ratling', 3, 'swarm', {
       hp: 9, speed: 236, dmg: 5, r: 18, xp: 1, gold: 1,
